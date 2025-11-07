@@ -1,3 +1,4 @@
+Commandes :
 1. git init
 2. npm install node
 3. npm install express
